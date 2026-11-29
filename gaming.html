@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NOVA GAMING</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">NOVA<span>GAMING</span></div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#games">Games</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="login-btn" onclick="showLogin()">
+                Login
+            </button>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="tagline">WELCOME TO THE NEXT LEVEL</p>
+
+            <h1>
+                ENTER THE<br>
+                <span>GAMING WORLD</span>
+            </h1>
+
+            <p class="description">
+                Discover amazing games, explore new worlds
+                and experience unlimited entertainment.
+            </p>
+
+            <a href="#games" class="main-btn">
+                EXPLORE GAMES
+            </a>
+        </div>
+
+    </section>
+
+    <!-- GAMES SECTION -->
+    <section class="games-section" id="games">
+
+        <h2>POPULAR <span>GAMES</span></h2>
+
+        <p class="subheading">
+            Discover your next favourite game.
+        </p>
+
+        <div class="game-container">
+
+            <div class="game-card">
+                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600"
+                alt="Cyber Gaming">
+
+                <h3>Cyber Arena</h3>
+                <p>Action • Multiplayer</p>
+                <button onclick="playGame('Cyber Arena')">Explore Game</button>
+            </div>
+
+            <div class="game-card">
+                <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600"
+                alt="Gaming setup">
+
+                <h3>Battle Zone</h3>
+                <p>Adventure • Action</p>
+                <button onclick="playGame('Battle Zone')">Explore Game</button>
+            </div>
+
+            <div class="game-card">
+                <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=600"
+                alt="Gaming">
+
+                <h3>Dark Universe</h3>
+                <p>Strategy • Adventure</p>
+                <button onclick="playGame('Dark Universe')">Explore Game</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+        <h2>ABOUT <span>NOVA</span></h2>
+        <p>
+            NOVA GAMING is a gaming discovery platform
+            where gamers can explore exciting games,
+            discover new adventures and enjoy gaming culture.
+        </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+        <h2>CONTACT <span>US</span></h2>
+        <p>Email: novagaming@example.com</p>
+        <p>Welcome to the NOVA Gaming Community!</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 NOVA GAMING | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+
+</body>
+</html>
